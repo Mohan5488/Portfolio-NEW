@@ -102,6 +102,43 @@
     padding: 3px 0;
   }
   
+  .experience-project {
+    margin-top: 16px;
+  }
+
+  .experience-project-header {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+    flex-wrap: wrap;
+  }
+
+  .experience-project-name {
+    font-weight: 600;
+    font-size: 17px;
+  }
+
+  .experience-project-kind {
+    color: #b1b2b3;
+    font-size: 13px;
+    font-style: italic;
+  }
+
+  .experience-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+  }
+
+  .experience-tech-tag {
+    font-size: 12px;
+    color: #d5d6d7;
+    border: 1px solid rgba(133, 76, 230, 0.5);
+    padding: 2px 8px;
+    border-radius: 6px;
+  }
+
   @media (max-width: 768px) {
     .experience-logo {
       width: 72px;

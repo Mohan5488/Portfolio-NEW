@@ -19,7 +19,7 @@ const Navbar = () => {
         </div>
         <div className="nav-right">
             <ul>
-                <li><a href="#home">Journey</a></li>
+                <li><Link to="/" onClick={() => document.getElementById('home')?.scrollIntoView({behavior: 'smooth'})}>Journey</Link></li>
                 <li><Link to="/experience">Experience</Link></li>
             </ul>
         </div>
@@ -36,7 +36,7 @@ const Navbar = () => {
           whileInView={{opacity:1, y : 0}}
           transition={{ duration: 0.7 }}
           viewport={{ once: true }}
-          onClick={() => setBar(false)}><a href="/">Journey</a></motion.li>
+          onClick={() => setBar(false)}><Link to="/">Journey</Link></motion.li>
           <motion.li
           initial = {{opacity: 0, y : 25}}
           whileInView={{opacity:1, y : 0}}
@@ -46,12 +46,12 @@ const Navbar = () => {
           initial = {{opacity: 0, y : 25}}
           whileInView={{opacity:1, y : 0}}
           transition={{ duration: 0.7 }}
-          viewport={{ once: true }} onClick={() => setBar(false)}><a href="/projects">Projects</a></motion.li>
+          viewport={{ once: true }} onClick={() => setBar(false)}><Link to="/projects">Projects</Link></motion.li>
           <motion.li
           initial = {{opacity: 0, y : 25}}
           whileInView={{opacity:1, y : 0}}
           transition={{ duration: 0.7 }}
-          viewport={{ once: true }} onClick={() => setBar(false)}><a href="/contact">Contact</a></motion.li>
+          viewport={{ once: true }} onClick={() => setBar(false)}><Link to="/contact">Contact</Link></motion.li>
         </ul>
         <button className="login-button">Resume</button>
       </div>
