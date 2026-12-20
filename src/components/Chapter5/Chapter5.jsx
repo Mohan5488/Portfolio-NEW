@@ -28,6 +28,7 @@ const Chapter5 = () => {
             <Link to="/contact"><button>Contact Me</button></Link>
             <Link to="/projects"><button>Projects</button></Link>
             <Link to="/experience"><button>Experience</button></Link>
+            <a href="/assets/Krishna_Mohan_Resume.pdf" target="_blank" rel="noopener noreferrer"><button>Resume</button></a>
           </div>
         </div>
       </div>
