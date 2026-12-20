@@ -10,7 +10,7 @@ const Chapter5 = () => {
 
       <div className="space">
         <div className="left-side">
-          <img src="/assets/profile.jpg" alt="" />
+          <img src="/assets/krishna-mountains.jpg" alt="Krishna Mohan looking out over the mountains" />
         </div>
         <div className="right-side">
           <h2>Current Focus</h2>

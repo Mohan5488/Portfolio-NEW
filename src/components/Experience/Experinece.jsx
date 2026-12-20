@@ -8,30 +8,58 @@ const experiences = [
         image : "https://sweya.ai/favicon.ico",
         entries: [
           {
-            role: "Machine Learning Intern",
+            role: "Agentic AI Engineer",
+            type: "Full-Time",
+            start: "Jul 2026",
+            end: "Present",
+            projects: [
+              {
+                name: "Invoice Data Extraction System",
+                kind: "Client Project",
+                tech: ["LangGraph", "Gemini", "Azure AI Document Intelligence", "Python"],
+                bullets: [
+                  "Developed and deployed a production-grade Agentic AI invoice extraction system using LangGraph and Gemini, generating vendor-specific Python regex extractors with automated JSON validation and iterative refinement.",
+                  "Integrated Azure AI Document Intelligence for OCR processing of scanned invoices, implementing secure deletion of analysis results immediately after text retrieval.",
+                  "Delivered the Telecom invoice extraction workflow, which received client sign-off; currently extending the solution to Utility invoices. Enabled client-side generation and evaluation of 20 vendor-specific extractors from approximately 1,000 invoices, achieving reported extraction accuracy above 90%.",
+                  "Reduced manual invoice processing time by about 83% (from approximately 30 minutes to 5 minutes, including user review) by implementing reusable vendor-specific extractors and automated regeneration for failed cases using three representative invoices."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+    {
+        company: "Sweya AI",
+        location: "Visakhapatnam, India",
+        image : "https://sweya.ai/favicon.ico",
+        entries: [
+          {
+            role: "Agentic AI Intern",
             type: "Internship",
             start: "May 2025",
-            end: "Jul 2025",
-            bullets: [
-              "Contributed to a computer vision project for COW UNIQUE IDENTIFICATION POC while explicitly improving skills in real-world ML deployment.",
-              "Worked on ML workflows and experimented with structured data for practical business use cases.",
-              "Gained experience with model evaluation, error reduction, and continuous improvement of deployed ML modules."
-            ]
-          },
-          {
-            role: "Machine Learning (Part-time)",
-            type: "Part-time",
-            start: "Jul 2025",
-            end: "Present",
-            bullets: [
-              "Gaining hands-on experience with cutting-edge AI technologies including Agentic AI, Generative AI, and tool-using agents.",
-              "Learning and applying frameworks such as LangChain and LangGraph for building stateful and agent-driven workflows.",
-              "Continuing to support the team part-time by applying new learnings from internship into ongoing projects."
+            end: "Jun 2026",
+            projects: [
+              {
+                name: "Checkout Recommendation Agent",
+                kind: "Client PoC",
+                tech: ["FastAPI", "PostgreSQL", "pgvector"],
+                bullets: [
+                  "Secured client approval for full-scale development of an AI-powered checkout recommendation PoC that analyzes cart contents, calculates the price gap to the next reward milestone, and recommends relevant products within dynamic price constraints.",
+                  "Built the backend with FastAPI and PostgreSQL, collecting store product data and using pgvector similarity search for product recommendations."
+                ]
+              },
+              {
+                name: "Cow Identification System",
+                kind: "PoC",
+                tech: ["OpenCV", "ORB", "KNN", "Cascade Classifier"],
+                bullets: [
+                  "Designed a computer vision PoC that identifies cows from nose biometric patterns to support highway accident prevention, using ORB feature matching with KNN and a custom cascade classifier to link each cow to a persistent identity and owner record."
+                ]
+              }
             ]
           }
         ]
       }
-      
 ]
 
 const Experience = () => {
@@ -59,6 +87,24 @@ const Experience = () => {
                     <span className='experience-type'>{e.type}</span>
                     <span className='experience-dates'>{e.start} – {e.end}</span>
                   </div>
+                  {e.projects && e.projects.map((p, k) => (
+                    <div key={k} className='experience-project'>
+                      <div className='experience-project-header'>
+                        <span className='experience-project-name'>{p.name}</span>
+                        <span className='experience-project-kind'>{p.kind}</span>
+                      </div>
+                      <div className='experience-tech'>
+                        {p.tech.map((t, m) => (
+                          <span key={m} className='experience-tech-tag'>{t}</span>
+                        ))}
+                      </div>
+                      <ul className='experience-bullets'>
+                        {p.bullets.map((b, j) => (
+                          <li className='experience-bullet' key={j}>{b}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
                   {e.bullets && (
                     <ul className='experience-bullets'>
                       {e.bullets.map((b, j) => (

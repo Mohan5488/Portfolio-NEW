@@ -12,7 +12,7 @@ const Hero = () => {
         <div id="home" className="hero-component">
             <h1>Every system has a Story</h1>
             <h2>This one is MINE</h2>
-            <a href="#chapter"><button>Start The Journey</button></a>
+            <button onClick={() => document.getElementById('chapter')?.scrollIntoView({behavior: 'smooth'})}>Start The Journey</button>
         </div>
     </Threads>
    </>
