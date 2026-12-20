@@ -21,6 +21,7 @@ const Navbar = () => {
             <ul>
                 <li><Link to="/" onClick={() => document.getElementById('home')?.scrollIntoView({behavior: 'smooth'})}>Journey</Link></li>
                 <li><Link to="/experience">Experience</Link></li>
+                <li><a href="/assets/Krishna_Mohan_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
             </ul>
         </div>
         <FaBarsStaggered onClick={() => setBar(!bar)} className='bar-icon'/>
@@ -53,7 +54,7 @@ const Navbar = () => {
           transition={{ duration: 0.7 }}
           viewport={{ once: true }} onClick={() => setBar(false)}><Link to="/contact">Contact</Link></motion.li>
         </ul>
-        <button className="login-button">Resume</button>
+        <a className="login-button" href="/assets/Krishna_Mohan_Resume.pdf" target="_blank" rel="noopener noreferrer" onClick={() => setBar(false)}>Resume</a>
       </div>
     </>
   )
